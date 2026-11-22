@@ -5,100 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GameBlock — Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
-         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  h1 { font-size: 1.7rem; margin-bottom: .25rem }
-  h2 { font-size: 1.15rem; margin-top: 2.2rem }
-  .fecha { opacity: .65; font-size: .9rem }
-  .idioma { margin: 2rem 0; padding-top: 1.5rem; border-top: 1px solid rgba(128,128,128,.35) }
-  code { background: rgba(128,128,128,.15); padding: .1em .35em; border-radius: 3px }
+:root{color-scheme:light dark}body{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;font:16px/1.65 system-ui,sans-serif}h1{font-size:1.7rem}h2{font-size:1.15rem;margin-top:2rem}.fecha{opacity:.65;font-size:.9rem}.idioma{margin-top:3rem;padding-top:2rem;border-top:1px solid #8886}code{background:#8882;padding:.1em .35em;border-radius:3px}
 </style>
 </head>
 <body>
-
 <h1>GameBlock — Privacy Policy</h1>
-<p class="fecha">Last updated: 22 August 2026</p>
-
-<p>GameBlock (<code>com.bzngr.gameblock</code>) is a collection of games for two
-players on one device, published by Bzngr. This policy explains what the app does
-with your data. It is short because the app does very little.</p>
-
-<h2>What we collect: nothing</h2>
-<p>We do not run a server and the app has no accounts. Your house scoreboard,
-your settings and the birth year you enter on first launch are stored only on
-your own device and never leave it. Uninstalling the app deletes them.</p>
-
-<h2>Age</h2>
-<p>On first launch the app asks for your year of birth. It is used only to decide
-which kind of advertising you may be shown. It is not stored anywhere but on your
-device, and it is not shared with anyone.</p>
-
-<h2>Ads</h2>
-<p>The app shows advertising from Google AdMob. To serve those ads, AdMob collects
-your device advertising identifier and shares it with Google. Google uses it to
-select and measure the ads you see.</p>
-<p>You can change your consent at any time from <strong>Settings → Privacy and
-ads</strong> inside the app. If you declare that you are under 13, the app asks
-AdMob to treat you as a child: non-personalised ads only, general audience content
-only, and no purchase prompts.</p>
-<p>Google's own policy explains what it does with that data:
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-<p>The one purchase in the app removes the ads. After that no advertising
-identifier is collected at all.</p>
-
+<p class="fecha">Last updated: 22 November 2026</p>
+<p>GameBlock (<code>com.bzngr.gameblock</code>), published by Bzngr, is a collection of games for one or two players on one device. This policy covers local play, advertising, analytics and optional online rankings.</p>
+<h2>Local data and age</h2>
+<p>Your house scoreboard, personal records, settings and declared birth year are stored on your device. The birth year is used to choose age-appropriate features and advertising; the app does not send it to the ranking server. Removing the app removes this local data, but does not automatically delete scores already published online.</p>
+<h2>Optional online rankings</h2>
+<p>Opening the online rankings uses Firebase Authentication to create or reuse an anonymous technical identifier. No email, password or real name is requested. Joining the competition is optional: you can keep playing without taking part.</p>
+<p>When you join, our Firebase server stores an automatic alias and your ranking results. It receives the game, mode, difficulty, outcome, duration and, where applicable, game score to calculate points. It stores the points, game and win counts, best results, update times and temporary game tickets. Your alias, points, position and game counts may be shown to other players. Your internal authentication identifier is not included in those public rankings.</p>
+<p>We use Firebase Authentication, Cloud Functions and Cloud Firestore, operated by Google, to provide this feature. Ranking requests use HTTPS. Competition data is kept until you delete your competition profile. Temporary tickets expire after 24 hours and are removed by background cleanup. Provider security and operational logs may have their own retention periods.</p>
+<p>Your anonymous identity is kept on this device. Reinstalling the app or clearing its data can make you lose access to your previous profile. There is no account recovery or transfer between devices in this version.</p>
+<h2 id="delete-data">Deleting ranking data</h2>
+<p>Open <strong>World ranking → Delete my score → Confirm deletion</strong> in the app. This removes your competition profile, game tickets and weekly and all-time ranking entries. The anonymous Firebase Authentication identifier may remain for access to the online feature; this control deletes the competition data, not the provider's authentication record. For help with deletion or other privacy requests, contact <a href="mailto:hola.bzngr.apps@gmail.com">hola.bzngr.apps@gmail.com</a>.</p>
+<h2>Analytics</h2>
+<p>For profiles aged 13 and over, the app uses Google Analytics for Firebase to understand app use: screens visited, games and modes played, difficulty, duration, results and purchase events. The SDK may also process technical device and app-instance identifiers and network information. The app does not send player-written names, email addresses or birth years in these events. Analytics collection is disabled for profiles declaring an age under 13.</p>
+<h2>Advertising</h2>
+<p>The app uses Google AdMob and may use its advertising partners. Advertising SDKs may process advertising and device identifiers, network information, app interactions and diagnostic data to serve and measure ads. You can manage consent through <strong>Settings → Privacy and ads</strong>. Profiles declaring an age under 13 receive non-personalised advertising with child-treatment settings, general-audience content and no purchase prompts.</p>
+<p>The purchase that removes ads removes advertising placements. Analytics and optional ranking features have the separate data practices described above. See <a href="https://policies.google.com/technologies/partner-sites">Google's information about partner apps</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 <h2>Purchases</h2>
-<p>Purchases are handled by Google Play Billing. We never see your payment details.</p>
-
+<p>Purchases are handled by Google Play Billing. Bzngr does not receive your payment details.</p>
 <h2>Children</h2>
-<p>GameBlock is not directed at children under 13. Anyone who declares an age
-under 13 is given the child treatment described above.</p>
-
+<p>The app provides the age-dependent protections described above. The app does not offer online competition or enable analytics for profiles declaring an age under 13.</p>
 <h2>Contact</h2>
 <p><a href="mailto:hola.bzngr.apps@gmail.com">hola.bzngr.apps@gmail.com</a></p>
-
-<div class="idioma">
-
+<section class="idioma" lang="es">
 <h1>GameBlock — Política de privacidad</h1>
-<p class="fecha">Última actualización: 22 de agosto de 2026</p>
-
-<p>GameBlock (<code>com.bzngr.gameblock</code>) es una colección de juegos para dos
-jugadores en un mismo móvil, publicada por Bzngr. Esta política cuenta qué hace la
-app con tus datos. Es corta porque la app hace muy poco.</p>
-
-<h2>Qué recogemos: nada</h2>
-<p>No tenemos servidor y la app no tiene cuentas. El marcador de la casa, tus
-ajustes y el año de nacimiento que introduces al arrancar se guardan solo en tu
-aparato y no salen de él. Al desinstalar la app se borran.</p>
-
-<h2>La edad</h2>
-<p>Al primer arranque la app pregunta tu año de nacimiento. Sirve únicamente para
-decidir qué tipo de publicidad se te puede mostrar. No se guarda en ningún sitio
-salvo en tu móvil, y no se comparte con nadie.</p>
-
-<h2>Anuncios</h2>
-<p>La app muestra publicidad de Google AdMob. Para servirla, AdMob recoge el
-identificador de publicidad de tu aparato y lo comparte con Google, que lo usa
-para elegir y medir los anuncios que ves.</p>
-<p>Puedes cambiar tu consentimiento cuando quieras desde <strong>Ajustes →
-Privacidad y anuncios</strong>, dentro de la app. Si declaras ser menor de 13
-años, la app le pide a AdMob que te dé trato infantil: anuncios sin personalizar,
-contenido para todos los públicos y sin invitaciones a comprar.</p>
-<p>La política de Google explica qué hace con esos datos:
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-<p>La única compra de la app quita los anuncios. A partir de ahí no se recoge
-ningún identificador de publicidad.</p>
-
+<p class="fecha">Última actualización: 22 de noviembre de 2026</p>
+<p>GameBlock (<code>com.bzngr.gameblock</code>), publicada por Bzngr, es una colección de juegos para una o dos personas en un mismo dispositivo. Esta política describe el juego local, la publicidad, la analítica y las clasificaciones online opcionales.</p>
+<h2>Datos locales y edad</h2>
+<p>El marcador de la casa, los récords personales, los ajustes y el año de nacimiento declarado se guardan en el dispositivo. El año sirve para elegir las funciones y la publicidad adecuadas a la edad; la app no lo envía al servidor del ranking. Desinstalar la app elimina estos datos locales, pero no borra automáticamente las puntuaciones publicadas online.</p>
+<h2>Clasificaciones online opcionales</h2>
+<p>Al abrir la clasificación online se utiliza Firebase Authentication para crear o reutilizar un identificador técnico anónimo. No se pide correo, contraseña ni nombre real. Participar en la competición es opcional: puedes seguir jugando sin hacerlo.</p>
+<p>Al participar, nuestro servidor en Firebase guarda un alias automático y los resultados de clasificación. Recibe el juego, modo, dificultad, resultado, duración y, cuando corresponde, la puntuación del juego para calcular los puntos. Guarda puntos, número de partidas y victorias, mejores resultados, fechas de actualización y tickets temporales de partida. Otros jugadores pueden ver tu alias, puntos, posición y número de partidas. El identificador interno de autenticación no se incluye en esas clasificaciones públicas.</p>
+<p>Utilizamos Firebase Authentication, Cloud Functions y Cloud Firestore, operados por Google, para prestar esta función. Las peticiones del ranking utilizan HTTPS. Los datos de competición se conservan hasta que eliminas tu perfil de competición. Los tickets temporales caducan a las 24 horas y se eliminan mediante limpieza en segundo plano. Los registros de seguridad y funcionamiento del proveedor pueden tener sus propios plazos de conservación.</p>
+<p>La identidad anónima se conserva en este dispositivo. Reinstalar la app o borrar sus datos puede hacer perder el acceso al perfil anterior. Esta versión no ofrece recuperación de cuenta ni transferencia entre dispositivos.</p>
+<h2 id="borrar-datos">Borrar los datos del ranking</h2>
+<p>Abre <strong>Ranking mundial → Eliminar mi puntuación → Confirmar eliminación</strong> dentro de la app. Se eliminan el perfil de competición, los tickets y las entradas semanales e históricas. El identificador anónimo de Firebase Authentication puede mantenerse para acceder a la función online; este control borra los datos de competición, no el registro de autenticación del proveedor. Para recibir ayuda con el borrado u otras solicitudes de privacidad, escribe a <a href="mailto:hola.bzngr.apps@gmail.com">hola.bzngr.apps@gmail.com</a>.</p>
+<h2>Analítica</h2>
+<p>Para perfiles de 13 años o más, la app utiliza Google Analytics para Firebase para conocer el uso: pantallas visitadas, juegos y modos, dificultad, duración, resultados y eventos de compra. El SDK también puede procesar identificadores técnicos del dispositivo o de la instalación e información de red. La app no envía nombres escritos por jugadores, correos ni años de nacimiento en estos eventos. La recogida de analítica se desactiva para perfiles que declaren menos de 13 años.</p>
+<h2>Publicidad</h2>
+<p>La app utiliza Google AdMob y puede utilizar sus socios publicitarios. Los SDK de publicidad pueden procesar identificadores publicitarios y del dispositivo, información de red, interacciones y datos de diagnóstico para servir y medir anuncios. Puedes gestionar el consentimiento desde <strong>Ajustes → Privacidad y anuncios</strong>. Los perfiles que declaren menos de 13 años reciben anuncios sin personalizar, configuración de trato infantil, contenido para todos los públicos y ninguna invitación a comprar.</p>
+<p>La compra que quita los anuncios elimina los espacios publicitarios. La analítica y las clasificaciones opcionales tienen las prácticas de datos descritas por separado. Consulta la <a href="https://policies.google.com/technologies/partner-sites">información de Google sobre aplicaciones de socios</a> y la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a>.</p>
 <h2>Compras</h2>
-<p>Las compras las gestiona Google Play Billing. Nosotros no vemos tus datos de pago.</p>
-
+<p>Las compras las gestiona Google Play Billing. Bzngr no recibe tus datos de pago.</p>
 <h2>Menores</h2>
-<p>GameBlock no está dirigida a menores de 13 años. A quien declare menos de 13 se
-le da el trato infantil descrito arriba.</p>
-
+<p>La app aplica las protecciones de edad descritas arriba. No ofrece competición online ni activa la analítica para perfiles que declaren menos de 13 años.</p>
 <h2>Contacto</h2>
 <p><a href="mailto:hola.bzngr.apps@gmail.com">hola.bzngr.apps@gmail.com</a></p>
-
-</div>
+</section>
 </body>
 </html>
+
